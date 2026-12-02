@@ -65,15 +65,15 @@ AWS를 운영 사이트(Active), 온프레미스를 대기 사이트(Standby)로
 
 ## 🗓️프로젝트 수행 일정
  
-2026.11.O5 ~ 2026.12.04 / 전체 수행 일정
+2026.11.05 ~ 2026.12.04 / 전체 수행 일정
  
 | 단계 (Phase) | 기간 | 주요 수행 | 핵심 산출물 |
 | --- | --- | --- | --- |
-| 1. 기획 및 설계 | | 주제 선정, 역할 분담, 멘토링 반영 구조 확정 | 기획안, 아키텍처 설계 |
-| 2. 인프라 구축 | | AWS·온프레미스·KT Cloud 환경 구축, 사이트 간 연결 | 인프라 코드 |
-| 3. 핵심 기능 구현 | | 모니터링·알림, 진단 엔진, 복구 엔진, CI/CD 구현 | 엔진·설정 저장소 |
-| 4. 통합 및 테스트 | ~ 12/02 | 엔진 연동, 장애 시나리오(Pod·사이트 전환) 검증 | 테스트 결과 |
-| 5. 최종 제출 및 발표 | 12/03 ~ 12/04 | 산출물 제출(12/03), 최종 발표 및 시연(12/04) | 최종 발표 PPT, GitHub 저장소 |
+| 1. 기획 및 설계 | 11/05 ~ 11/13 | 주제 선정, 팀 빌딩 및 역할 분담 확정<br>아키텍처 설계, 멘토링(11/11) 피드백 반영 후 구조 수정 및 초기 구축 | 역할 분담 시트<br>아키텍처 설계서 |
+| 2. 인프라 구축 및 개발 | 11/17 ~ 11/23 | 파트별 로컬 개발 및 인프라 구축<br>강사님 미팅 후 기획안 수정(11/18), 기술 스택 발표(11/20) | 수정 기획안<br>기술 스택 발표 자료 |
+| 3. 통합 및 테스트 | 11/24 ~ 12/02 | 사이트 간 연결 및 엔진 연동 통합 테스트<br>최종 멘토링(11/25) 반영, 장애 시나리오(Pod·사이트 전환) 검증 | 통합 환경<br>장애 테스트 결과 |
+| 4. 발표 준비 및 제출 | 11/23 ~ 12/03 | 발표 PPT 제작, 시연 영상 촬영 및 편집<br>산출물 및 PPT 최종 제출 (12/03 18:00 마감) | 최종 발표 PPT<br>시연 영상 |
+| 5. 최종 발표 | 12/04 | 최종 발표 및 질의응답 | GitHub 저장소 |
  
 
 
@@ -181,8 +181,15 @@ Pod가 반복해서 죽거나 준비되지 않으면 알림이 진단 엔진으�
     <td align="center"><b>진단 엔진</b><br>FastAPI, Pydantic, SQLite<br>Alertmanager 알림 수신, 장애 유형 진단, incident 관리, 복구 엔진 이벤트 전달</td>
     <td align="center"><b>CI/CD</b><br>Jenkins, Argo CD, Kustomize<br>빌드·보안 검사 CI 파이프라인, GitOps 기반 AWS·온프렘 동시 배포, 배포 후 스모크 테스트</td>
   </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-onprem"><img src="https://img.shields.io/badge/elderberry-onprem-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/레포이름"><img src="https://img.shields.io/badge/레포이름-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-monitoring"><img src="https://img.shields.io/badge/elderberry--monitoring-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-aws"><img src="https://img.shields.io/badge/elderberry-aws-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-diagnosis-engine"><img src="https://img.shields.io/badge/elderberry-diagnosis-engine-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-gitops"><img src="https://img.shields.io/badge/elderberry-gitops-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+  </tr>
 </table>
-
 
 <br>
 
