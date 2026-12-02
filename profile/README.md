@@ -186,7 +186,7 @@ Pod가 반복해서 죽거나 준비되지 않으면 알림이 진단 엔진으�
     <td align="center"><a href="https://github.com/KTCloudElderberry/레포이름"><img src="https://img.shields.io/badge/레포이름-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
     <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-monitoring"><img src="https://img.shields.io/badge/elderberry--monitoring-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
     <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-aws"><img src="https://img.shields.io/badge/elderberry-aws-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
-    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-diagnosis-engine"><img src="https://img.shields.io/badge/elderberry-diagnosis-engine-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-diagnosis-engine"><img src="https://img.shields.io/badge/elderberry--diagnosis--engine-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
     <td align="center"><a href="https://github.com/KTCloudElderberry/elderberry-gitops"><img src="https://img.shields.io/badge/elderberry-gitops-181717?style=flat-square&logo=github&logoColor=white" /></a></td>
   </tr>
 </table>
