@@ -145,6 +145,7 @@ Pod가 반복해서 죽거나 준비되지 않으면 알림이 진단 엔진으�
 
 <br>
 
+
 ## 👥 팀원
 
 <table>
@@ -162,8 +163,7 @@ Pod가 반복해서 죽거나 준비되지 않으면 알림이 진단 엔진으�
     <td align="center"><img src="https://github.com/wonee1.png" width="90" /></td>
     <td align="center"><img src="https://github.com/heliosastra712.png" width="90" /></td>
     <td align="center"><img src="https://github.com/po3ric.png" width="90" /></td>
-    <td align="center"><img src="https://github.com/Kyoung1025
-.png" width="90" /></td>
+    <td align="center"><img src="https://github.com/Kyoung1025.png" width="90" /></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/jsk1109">고준석</a></td>
